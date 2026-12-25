@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Attention Is All You Need",
+    "text": "Transformers use self-attention mechanisms to process sequences in parallel, eliminating recurrence entirely. Multi-head attention captures different representation subspaces simultaneously, enabling superior modeling of long-range dependencies in NLP tasks. The transformer architecture achieves state-of-the-art results in machine translation while being significantly faster to train than RNN-based models.",
+    "keywords": ["transformer", "attention", "self-attention", "nlp", "parallel", "translation"]
+  },
+  {
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers",
+    "text": "BERT introduces bidirectional pre-training using masked language modeling and next sentence prediction. Fine-tuning on downstream tasks achieves state-of-the-art results in question answering, text classification, and named entity recognition. BERT processes text from both directions simultaneously, capturing richer contextual representations than unidirectional models.",
+    "keywords": ["bert", "pretraining", "bidirectional", "fine-tuning", "language model", "classification"]
+  },
+  {
+    "title": "GPT-3: Language Models are Few-Shot Learners",
+    "text": "Large language models with billions of parameters can perform few-shot learning without gradient updates. In-context learning from prompts enables GPT-3 to tackle translation, question answering, and code generation tasks. The scale of the model is critical: performance improves predictably as model size increases.",
+    "keywords": ["gpt", "few-shot", "language model", "in-context learning", "prompt", "scale"]
+  },
+  {
+    "title": "Graph Neural Networks: A Review of Methods and Applications",
+    "text": "GNNs generalize deep learning to graph-structured data using message passing between nodes. Applications include molecular property prediction, social network analysis, and knowledge graph reasoning. Graph convolutional networks extend CNNs to irregular graph domains through spectral or spatial convolutions.",
+    "keywords": ["gnn", "graph", "message passing", "knowledge graph", "neural network", "convolution"]
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "text": "RAG combines dense retrieval with sequence-to-sequence generation to ground language model outputs in retrieved documents. This approach reduces hallucination and improves factual accuracy in open-domain question answering. The retrieval component uses dense passage retrieval with bi-encoder architecture.",
+    "keywords": ["rag", "retrieval", "generation", "hallucination", "open-domain", "dense retrieval"]
+  },
+  {
+    "title": "Deep Learning for Natural Language Processing",
+    "text": "Deep neural networks have revolutionized natural language processing by learning hierarchical representations from raw text. CNNs, RNNs, and Transformers each offer different inductive biases for sequence modeling. Word embeddings like Word2Vec and GloVe provide dense vector representations that capture semantic similarity.",
+    "keywords": ["deep learning", "nlp", "rnn", "cnn", "representation", "word embedding"]
+  },
+  {
+    "title": "Knowledge Graphs in Natural Language Processing",
+    "text": "Knowledge graphs encode entities and relations as structured triples, enabling semantic search, question answering, and fact verification. Integration with neural models bridges symbolic and subsymbolic AI. ConceptNet and Wikidata provide large-scale structured knowledge for downstream NLP tasks.",
+    "keywords": ["knowledge graph", "entity", "relation", "semantic", "question answering", "structured"]
+  },
+  {
+    "title": "BART: Denoising Sequence-to-Sequence Pre-training for NLG",
+    "text": "BART is a denoising autoencoder for pretraining sequence-to-sequence models. It excels at abstractive summarization, achieving state-of-the-art ROUGE scores on CNN/DailyMail and XSum benchmarks. The encoder uses bidirectional attention like BERT while the decoder is autoregressive like GPT.",
+    "keywords": ["bart", "summarization", "abstractive", "rouge", "seq2seq", "denoising"]
+  },
+  {
+    "title": "Named Entity Recognition with Neural Networks",
+    "text": "Named entity recognition identifies and classifies entities such as persons, organizations, and locations in text. Bidirectional LSTM-CRF models achieve strong performance by combining contextual representations with sequence-level decoding. Transformer-based models further improve accuracy through pretraining on large corpora.",
+    "keywords": ["ner", "named entity", "lstm", "crf", "entity recognition", "classification"]
+  },
+  {
+    "title": "Text Summarization: A Survey",
+    "text": "Automatic text summarization condenses documents while preserving key information. Extractive methods select important sentences directly from the source, while abstractive methods generate new text. Neural approaches using pointer networks enable copying from source documents while also generating novel phrases.",
+    "keywords": ["summarization", "extractive", "abstractive", "pointer network", "document", "neural"]
+  },
+  {
+    "title": "Topic Modeling with Latent Dirichlet Allocation",
+    "text": "LDA is a generative probabilistic model that discovers latent topics in document collections. Each document is represented as a mixture of topics, and each topic as a distribution over words. Variational inference and Gibbs sampling are common approaches for approximate posterior inference in LDA.",
+    "keywords": ["lda", "topic model", "dirichlet", "latent", "probabilistic", "inference"]
+  },
+  {
+    "title": "Speech Recognition with Deep Neural Networks",
+    "text": "Deep neural networks have replaced Gaussian mixture models in modern automatic speech recognition systems. End-to-end models like DeepSpeech and Whisper directly map audio spectrograms to character sequences using CTC or attention-based decoding. Wav2Vec 2.0 uses self-supervised pretraining on unlabeled speech data.",
+    "keywords": ["speech recognition", "deep neural network", "ctc", "whisper", "wav2vec", "audio"]
+  }
+]
